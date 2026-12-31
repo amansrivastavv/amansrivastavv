@@ -1,46 +1,20 @@
-────────────────────────────────────────────
+# Aman Srivastav
 
-AMAN KUMAR SRIVASTAV
+**Frontend Engineer** building production web applications across SaaS, e-commerce and enterprise platforms.
 
-Frontend / Full-Stack Engineer
+[Portfolio](https://amansrivastav.com) · [LinkedIn](https://www.linkedin.com/in/amansrivastavv) · [Email](mailto:hello@amansrivastav.com)
 
-Building production web applications across
-SaaS, e-commerce and enterprise platforms.
+## Selected work
 
-React · Next.js · TypeScript · Node.js · PHP
+| Project | What it is | Stack |
+|---|---|---|
+| **Kokuyo India** | B2B/B2C e-commerce platform | Next.js, React, TypeScript, Cashfree |
+| **Health / Business Platform** | SaaS platform and operational workflows | Next.js, Node.js, MySQL |
+| **Enterprise Admin Systems** | Dashboards, CRM and internal tools | React, Node.js, PHP |
 
-────────────────────────────────────────────
+## Tech
 
-SELECTED WORK
-
-01  Kokuyo India
-    B2B / B2C E-commerce Platform
-    Next.js · React · TypeScript · Cashfree
-
-02  Health / Business Platform
-    SaaS platform and operational workflows
-    Next.js · Node.js · MySQL
-
-03  Enterprise Admin Systems
-    Dashboards, CRM and internal business tools
-    React · Node.js · PHP
-
-────────────────────────────────────────────
-
-ENGINEERING
-
-Frontend       React · Next.js · TypeScript
-Backend        Node.js · NestJS · PHP
-Data           MySQL · MongoDB
-Infrastructure Docker · Linux · Nginx · Cloudflare
-
-────────────────────────────────────────────
-
-EXPERIENCE
-
-Frontend / Full-Stack Development
-Production applications · SaaS · E-commerce ·
-Enterprise platforms · Cloud deployment
-
-────────────────────────────────────────────
-
+- **Frontend:** React, Next.js, TypeScript
+- **Backend:** Node.js, NestJS, PHP
+- **Data:** MySQL, MongoDB
+- **Infrastructure:** Docker, Linux, Nginx, Cloudflare
