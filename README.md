@@ -1,4 +1,4 @@
-# Hi, I'm Aman Srivastav 👋
+# Hi, I'm Aman Srivastav 
 
 **Frontend Engineer** in Noida, building production web applications from UI to deployment.
 
